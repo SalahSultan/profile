@@ -1,0 +1,394 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #010101;
+    color: #fff;
+}
+
+/* HEADER */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #010101;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 150px;
+    z-index: 999;
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: #fff;
+    text-decoration: none;
+}
+.navigation {
+    margin-left: 30px; /* adjust this value if needed */
+}
+
+.navigation a {
+    color: #e2e5f2;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 500;
+    margin-left: 25px;
+}
+
+.navigation a:hover {
+    color: #058e80;
+}
+
+/* SECTIONS */
+section {
+    padding: 100px 200px;
+}
+
+.title {
+    text-align: center;
+    font-size: 2.2em;
+    font-weight: 800;
+    color: #a9a9a9;
+    margin-bottom: 30px;
+}
+
+/* HOMEPAGE LEFT ALIGN */
+.main {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* pushes content to the bottom */
+    align-items: flex-start;   /* keeps content left-aligned */
+    padding-left: 200px;       /* keep space from left */
+    padding-bottom: 150px;      /* extra space from bottom */
+    padding-top: 80px;        /* space below navbar */
+    background: url(image/background.jpeg) no-repeat center center/cover fixed;
+    text-align: left;
+}
+
+.main h2 {
+    font-size: 2em;
+    font-weight: 700;
+    color: #fff;
+    white-space: nowrap;
+}
+
+.main h2 span {
+    color: #fff;
+    font-size: 2.5em;
+    display: inline;
+    margin-left: 10px;
+}
+
+.main h3 {
+    font-size: 1.5em;
+    margin-top: 15px;
+    color: #fff;
+}
+
+.social-icons {
+    margin-top: 20px;
+}
+
+.social-icons a {
+    font-size: 1.8em;
+    margin: 0 15px;
+    color: #fff;
+}
+
+.social-icons a:hover {
+    color: #058e80;
+}
+
+/* CARD */
+.card {
+    background: #fff;
+    color: #000;
+    width: 50em;
+    margin: 25px auto;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+    box-shadow: 0 5px 25px rgba(71, 33, 131, 0.15);
+    transition: 0.7s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* ABOUT SECTION ICON CENTERED */
+#about .icon {
+    display: flex;
+    justify-content: center;
+    font-size: 8em;
+    color: #292a2e;
+    margin-bottom: 10px;
+}
+
+#about .info p {
+    text-align: left;
+    font-size: 1em;
+    line-height: 1.5em;
+}
+
+/* FLEX CONTAINER FOR CARDS */
+.content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+/* SERVICES SECTION */
+.services {
+    background-color: #000;
+    color: #fff;
+}
+
+.service-card {
+    background-color: #fff;
+    color: #000;
+    flex: 1 1 30%;
+    min-width: 250px;
+    max-width: 30%;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 25px rgba(71, 33, 131, 0.15);
+    transition: 0.7s ease;
+}
+
+.service-card:hover {
+    transform: scale(1.05);
+}
+
+.service-card .icon {
+    font-size: 4em;
+    color: #292a2e;
+    margin-bottom: 10px;
+}
+
+.service-card .info h3 {
+    font-size: 1.4em;
+    margin-bottom: 10px;
+}
+
+.service-card .info p {
+    font-size: 0.95em;
+}
+
+/* PROJECTS SECTION */
+.projects {
+    background-color: #010101;
+}
+
+.project-card {
+    background: #fff;
+    color: #000;
+    flex: 1 1 30%;
+    min-width: 250px;
+    max-width: 30%;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+    box-shadow: 0 5px 25px rgba(71, 33, 131, 0.15);
+    transition: 0.7s ease;
+}
+
+.project-card:hover {
+    transform: scale(1.05);
+}
+
+.project-card h3 {
+    color: #058e80;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    font-size: 0.95em;
+    margin-bottom: 5px;
+}
+
+/* CERTIFICATES SECTION */
+.certificates {
+    background-color: #000;
+}
+
+.certificate-card {
+    background: #fff;
+    color: #000;
+    flex: 1 1 30%;
+    min-width: 200px;
+    max-width: 30%;
+    margin: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 25px rgba(71, 33, 131, 0.15);
+    transition: 0.7s ease;
+}
+
+.certificate-card:hover {
+    transform: scale(1.05);
+}
+
+/* HOBBIES */
+.hoppies {
+    background-color: #010101;
+}
+
+.hoppies-card {
+    background: #fff;
+    color: #000;
+    flex: 1 1 45%;
+    min-width: 250px;
+    max-width: 45%;
+    margin: 20px;
+    border-radius: 10px;
+    text-align: center;
+    padding: 15px;
+    transition: 0.7s ease;
+}
+
+.hoppies-card:hover {
+    transform: scale(1.05);
+}
+
+.hoppies-image img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* DRAWING GALLERY */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.gallery img {
+    width: 45%;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    transition: 0.5s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* CONTACT */
+.contact .card {
+    background: #fff;
+    color: #000;
+    flex: 1 1 30%;
+    min-width: 250px;
+    max-width: 30%;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.contact .icon {
+    font-size: 4.5em;
+    margin-bottom: 10px;
+}
+
+.contact .info h3 {
+    font-size: 1.2em;
+}
+
+.contact .info p {
+    font-size: 1.1em;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #56565a;
+    color: #fff;
+    padding: 2em;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.footer-title span {
+    color: #fff;
+}
+
+/* RESPONSIVE */
+@media (max-width:1024px) {
+    header {
+        padding: 12px 20px;
+    }
+
+    .navigation a {
+        margin-left: 10px;
+    }
+
+    section {
+        padding: 80px 20px;
+    }
+
+    .service-card, .project-card, .certificate-card {
+        flex: 1 1 45%;
+        max-width: 45%;
+    }
+
+    .hoppies-card {
+        flex: 1 1 80%;
+        max-width: 80%;
+    }
+
+    .gallery img {
+        width: 45%;
+    }
+}
+
+@media (max-width:641px) {
+    body {
+        font-size: 14px;
+    }
+
+    .main {
+        padding-left: 20px;
+    }
+
+    .main h2 {
+        font-size: 1.6em;
+    }
+
+    .main h2 span {
+        font-size: 1.8em;
+    }
+
+    .main h3 {
+        font-size: 1.2em;
+    }
+
+    .gallery img {
+        width: 90%;
+    }
+
+    .service-card, .project-card, .certificate-card {
+        flex: 1 1 90%;
+        max-width: 90%;
+    }
+}
